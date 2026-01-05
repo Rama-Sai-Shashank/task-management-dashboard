@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# 📝 Task Management Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive Task Management Dashboard built using **React.js**, **Redux Toolkit**, and **Material UI**.  
+This project demonstrates core frontend skills including state management, UI design, testing, and CI setup.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- 📋 Display list of tasks
+- ➕ Add new tasks with mandatory title
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks instantly
+- 🔁 Toggle task status (Pending / Completed)
+- 🎯 Filter tasks (All / Completed / Pending)
+- 🔍 Search tasks by title (works with filters)
+- 🌗 Light / Dark theme toggle
+- 🎨 Advanced UI with animations and hover effects
+- 🧪 Unit testing using Jest & React Testing Library
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+- **Frontend**: React.js (Functional Components & Hooks)
+- **State Management**: Redux Toolkit
+- **UI Library**: Material UI (MUI)
+- **Testing**: Jest, React Testing Library
+- **CI (Bonus)**: GitHub Actions
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── app/
+│   └── store.js
+├── features/
+│   └── tasks/
+│       └── tasksSlice.js
+├── components/
+│   ├── TaskForm.jsx
+│   ├── TaskList.jsx
+│   ├── TaskItem.jsx
+│   ├── FilterBar.jsx
+│   └── ThemeToggle.jsx
+├── pages/
+│   └── Dashboard.jsx
+├── __tests__/
+│   └── TaskApp.test.jsx
+├── App.js
+└── index.js
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Installation & Setup
 
-### `npm run eject`
+1. Clone the repository:
+   ```bash
+   git clone <your-repo-url>
+   cd task-dashboard
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. Run the application:
+   ```bash
+   npm start
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+4. Open in browser:
+   ```
+   http://localhost:3000
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 🧪 Running Tests
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm test
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🎥 Loom Video Explanation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+A short Loom video is included explaining:
+- Application features
+- Redux Toolkit state flow
+- Component structure
+- UI decisions and design choices
+- Testing and CI setup
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🧠 Design & Development Decisions
 
-### Making a Progressive Web App
+- Redux Toolkit was chosen to reduce boilerplate and manage global state efficiently.
+- Material UI was used to build a clean, professional, and responsive interface.
+- Role-based queries were used in tests to follow accessibility best practices.
+- Mock data was used to simulate API behavior as no backend was required.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## ⭐ Bonus Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Unit tests using Jest & React Testing Library
+- GitHub Actions CI pipeline for automated testing and build
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📌 Author
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Rama Sai Shashank**  
+Frontend Developer Intern Applicant
